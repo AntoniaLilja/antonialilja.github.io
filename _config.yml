@@ -12,7 +12,7 @@ site_theme               : "dirt" # The available themes options are "default", 
 title                    : "Dr. Antonia Lilja"
 title_separator          : "-"
 name                     : &name "Antonia Lilja"
-description              : &description "Antonia Lilja's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Antonia Lilja's portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://antonialilja.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -28,7 +28,7 @@ author:
   pronouns         : "she/her"
   bio              : "Welcome to my page!"
   location         : "Lübeck"
-  employer         : "Universität zu Lübeck | UKSH Lübeck"
+  employer         : "UKSH Lübeck"
   uri              : # URL
   email            : "none@example.org" 
 
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : Antonia Lilja
+  linkedin         : antonia-lilja
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
