@@ -23,14 +23,14 @@ repository               : "AntoniaLilja/antonialilja.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Dr. Antonia Lilja"
   pronouns         : "she/her"
   bio              : "Welcome to my page!"
   location         : "Hamburg | Lübeck"
   employer         : "UKSH Lübeck"
   uri              : # URL
-  email            : "none@example.org" 
+ # email            : #"none@example.org" 
 
   # Academic websites
   academia         : # URL
@@ -245,9 +245,9 @@ defaults:
     values:
       layout: single
       author_profile: true
-      read_time: true
+      read_time: false #true
       comments: true
-      share: true
+      share: false #true
       related: true
   # _pages
   - scope:
@@ -290,7 +290,7 @@ defaults:
     values:
       layout: talk
       author_profile: true
-      share: true
+      share: false #true
 
 
 # Sass/SCSS
